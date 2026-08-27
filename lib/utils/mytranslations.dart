@@ -34,3 +34,15 @@ class MyTranslations extends Translations {
           'henTextTow': 'Enter your Password',
           'bottonLogIn': 'Sing In ',
           //////////////
+
+          //pageSingUp
+          'textSingUp': 'Create Account',
+          'body1': 'Already have an account?',
+          'body2': ' SingIn!',
+
+          'lable1': 'First Name',
+          'hinText1': 'Enter your First Name',
+
+          'lable2': 'Last Name',
+          'hinText2': 'Enter your Last Name',
+
