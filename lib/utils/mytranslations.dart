@@ -10,3 +10,15 @@ class MyTranslations extends Translations {
           'textTitileThree': 'Clinic',
           'textBody':
               'The Medical Clinic with real-time\nsecure payments, anytime, anywhere.',
+          //////////////////
+          //onbourding
+          'onboudingTitelOne': 'Medicine',
+          'onboudingSubTitelOne':
+              'More and More third world sction and techonolge\n       educated  pepole are heading for more',
+          'onboudingTitelTow': 'HealthCare',
+          'onboudingSubTitelTow':
+              'More and More third world sction and techonolge\n       educated  pepole are heading for more',
+          'onBourdingButton': 'Get Started',
+          ///////////////
+          //ChoosrLogInSingUp
+          'LogIn': 'Log In ',
