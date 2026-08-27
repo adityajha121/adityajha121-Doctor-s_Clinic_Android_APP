@@ -46,3 +46,15 @@ class MyTranslations extends Translations {
           'lable2': 'Last Name',
           'hinText2': 'Enter your Last Name',
 
+          'lable3': 'Phone',
+          'hinText3': 'Enter your Phone',
+
+          'lable4': 'Age',
+          'hinText4': 'Enter your Age',
+
+          'lable5': 'Password',
+          'hinText5': 'Enter your Password',
+
+          'bottonSingIn': 'Sing In ',
+          //////////////
+          //homePage
