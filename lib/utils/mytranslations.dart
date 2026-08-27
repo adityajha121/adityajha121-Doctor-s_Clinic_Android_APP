@@ -22,3 +22,15 @@ class MyTranslations extends Translations {
           ///////////////
           //ChoosrLogInSingUp
           'LogIn': 'Log In ',
+          'SingUp': 'Sing Up',
+          ////////////////
+          //pageLogIn
+          'SingIn': 'Sing In',
+          'bodyOne': '  Don`t have an account?',
+          'bodyTow': ' SingUp!',
+          'lableOne': 'Phone',
+          'hinTextOne': 'Enter your Phone',
+          'lableTow': 'Password',
+          'henTextTow': 'Enter your Password',
+          'bottonLogIn': 'Sing In ',
+          //////////////
