@@ -58,3 +58,15 @@ class MyTranslations extends Translations {
           'bottonSingIn': 'Sing In ',
           //////////////
           //homePage
+          'textOne': 'Wolcom\nBack',
+          'hintext': 'Search',
+          'textTow': 'Categories',
+          'catTextOne': 'pediatric',
+          'catTextTow': 'Neurosurg',
+          'catTextThree': 'Cardiolog',
+          'catTextFour': 'psychiatry',
+          'textThree': 'Top Doctor',
+
+          //Doctors
+
+          "dr_serena": 'Dr. Serena Gome',
