@@ -70,3 +70,15 @@ class MyTranslations extends Translations {
           //Doctors
 
           "dr_serena": 'Dr. Serena Gome',
+          "dr_jorg": 'Dr.Jorg Khan',
+          "dr_samer": 'Dr. samer Gome',
+          "dr_kiran": 'Dr. Kiran shakia',
+          "dr_safa": 'Dr. Safa shakia',
+          "medicine_specialist": 'Medicine SpecialList',
+          "experience": 'Experience',
+          "patients": 'Patients',
+          "8_years": '8 yours',
+          "5_years": '5 yours',
+          "6_years": '6 yours',
+          "1_08k": '1.8K',
+          "2_7k": '2.7S',
