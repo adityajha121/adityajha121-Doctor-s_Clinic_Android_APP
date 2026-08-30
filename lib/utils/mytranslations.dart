@@ -82,3 +82,15 @@ class MyTranslations extends Translations {
           "6_years": '6 yours',
           "1_08k": '1.8K',
           "2_7k": '2.7S',
+
+          "2_07k": '07K',
+
+          ///
+          //PageHomeScreen
+          'titel1': 'Home',
+          'titel2': 'Appointments',
+          'titel3': 'Profile',
+          'titel4': 'Setting',
+          //////
+          //Appointment
+          'textTop': 'My Appointment',
