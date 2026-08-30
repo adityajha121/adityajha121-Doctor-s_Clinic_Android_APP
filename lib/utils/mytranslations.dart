@@ -106,3 +106,15 @@ class MyTranslations extends Translations {
           'diagnosisOne': 'Cardiolog',
           'dataOne': '15/7/2026 ',
           'timeOne': '01:30 Pm',
+          'statusOne': 'popular',
+          /////ListTow
+          'IdTow': '2',
+          'doctornameTow': 'Dr. Safa shak',
+          'diagnosisTow': 'psychiatry',
+          'dataTow': '12/7/2026 ',
+          'timeTow': '01:30 Pm',
+          'statusTow': 'On hold',
+          /////ListThree
+          'IdThree': '3',
+          'doctornameThree': 'Dr. Serena',
+          'diagnosisThree': 'pediatric',
