@@ -94,3 +94,15 @@ class MyTranslations extends Translations {
           //////
           //Appointment
           'textTop': 'My Appointment',
+          'SearchHinText': 'Search by Doctor`s Name',
+          'Data': 'Data',
+          'Time': 'Time',
+          'nameDoctor': 'Doctor',
+          'Id': 'Id',
+          'Diagnosis': 'Diagnosis',
+          //////listOne
+          'IdOne': '1',
+          'doctornameOne': 'Dr. Kiran shak',
+          'diagnosisOne': 'Cardiolog',
+          'dataOne': '15/7/2026 ',
+          'timeOne': '01:30 Pm',
