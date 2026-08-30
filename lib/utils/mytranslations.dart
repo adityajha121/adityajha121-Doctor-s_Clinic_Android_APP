@@ -118,3 +118,15 @@ class MyTranslations extends Translations {
           'IdThree': '3',
           'doctornameThree': 'Dr. Serena',
           'diagnosisThree': 'pediatric',
+          'dataThree': '14/7/2026  ',
+          'timeThree': '11:00 Am',
+          'statusThree': 'unacceptab',
+          //////
+          //pageProfile
+          //  'text': 'Profile',
+          ////listOne
+          'nameOne': 'Dr. Serena Gome',
+          'specialtyOne': 'pediatric',
+          'hospitalOne': 'Hospital Al Nour',
+
+          ///ListTow
