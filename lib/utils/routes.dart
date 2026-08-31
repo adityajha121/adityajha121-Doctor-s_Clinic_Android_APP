@@ -18,3 +18,13 @@ import 'package:doctors_clinic/ui/screen/outh/pages%20doctor/pagedoctorThree.dar
 import 'package:doctors_clinic/ui/screen/outh/setting/settingScreen.dart';
 import 'package:doctors_clinic/ui/screen/outh/profile/profileScreen.dart';
 import 'package:doctors_clinic/ui/screen/outh/SingUp/singUpScreen.dart';
+import 'package:doctors_clinic/ui/screen/splash_screen/splash.dart';
+import 'package:flutter/material.dart';
+
+Map<String, Widget Function(BuildContext)> routes = {
+  AppRoutes.splashScreen: (context) => const SplashScreen(),
+  AppRoutes.onboarding: (context) => const Onboarding(),
+  AppRoutes.choseLogInSingIn: (context) => const ChoseLogInSingIn(),
+  AppRoutes.login: (context) => const LogIn(),
+  AppRoutes.singUp: (context) => const SingUp(),
+  AppRoutes.homePage: (context) => const HomeScreen(),
