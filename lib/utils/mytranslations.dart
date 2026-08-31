@@ -130,3 +130,15 @@ class MyTranslations extends Translations {
           'hospitalOne': 'Hospital Al Nour',
 
           ///ListTow
+          'nameTow': 'Dr.Jorg Khane',
+          'specialtyTow': 'Neurosurg',
+          'hospitalTow': 'Hospital Al Nour',
+          //ListThree
+          'nameThree': 'Dr.Serena Gome',
+          'specialtyThree': 'Cardiolog',
+          'hospitalThree': 'Hospital Al Nour',
+          //ListFour
+          'nameFour': 'Dr. Safa shakia',
+          'specialtyFour': 'psychiatry',
+          'hospitalFour': 'Hospital Al Nour',
+          //lan
