@@ -178,3 +178,15 @@ class MyTranslations extends Translations {
           ////////////////
 
           //ChoosrLogInSingUp
+          'LogIn': 'تسجيل دخول',
+          'SingUp': 'انشاء حساب',
+          ////////////////
+
+          //pageLogIn
+          'SingIn': 'تسجيل الدخول',
+          'bodyOne': ' ليس لديك حساب؟',
+          'bodyTow': ' سجل الان',
+          'lableOne': 'الرقم',
+          'hinTextOne': 'ادخل رقم الهاتف',
+          'lableTow': 'كلمة المرور',
+          'henTextTow': 'ادخل كلمة المرور',
