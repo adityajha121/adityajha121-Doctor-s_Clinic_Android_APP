@@ -8,3 +8,13 @@ import 'package:get/get.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
+class ChoseLogInSingIn extends GetView<ChangSingInLogInImp> {
+  const ChoseLogInSingIn({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    ChangSingInLogInImp controller = Get.put(ChangSingInLogInImp());
+    return Scaffold(
+      body: Stack(
+        children: [
+          Container(
