@@ -154,3 +154,15 @@ class MyTranslations extends Translations {
           //editAcount
           'appbartext': 'Edit Account',
           'labelText': 'Phone Nummber',
+          'labelTex': 'PassWord',
+
+          'buttonSave': 'Save',
+        },
+        'ar': {
+          //splash
+          'textTitileOne': 'مرحبا بك     ',
+          'textTitileTow': 'غي العيادة',
+          'textTitileThree': 'الطبية',
+          'textBody':
+              'العيادة الطبية مع مدفوعات امنة في الوقت\n الفعلي في اي وقت واي مكان',
+          //////////////////
