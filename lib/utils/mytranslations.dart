@@ -166,3 +166,15 @@ class MyTranslations extends Translations {
           'textBody':
               'العيادة الطبية مع مدفوعات امنة في الوقت\n الفعلي في اي وقت واي مكان',
           //////////////////
+
+          //onbourding
+          'onboudingTitelOne': 'الطب',
+          'onboudingSubTitelOne':
+              'يتجه المزيد والمزيد من سكان العالم الثالث \n       المتعلمين تقنيا نحو المزيد',
+          'onboudingTitelTow': 'الرعاية الصحية',
+          'onboudingSubTitelTow':
+              'يتجه المزيد والمزيد من سكان العالم الثالث \n       المتعلمين تقنيا نحو المزيد',
+          'onBourdingButton': 'ابدا',
+          ////////////////
+
+          //ChoosrLogInSingUp
