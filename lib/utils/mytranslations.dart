@@ -142,3 +142,15 @@ class MyTranslations extends Translations {
           'specialtyFour': 'psychiatry',
           'hospitalFour': 'Hospital Al Nour',
           //lan
+
+          'langouge': 'Langouge ',
+          'settings': 'Settings',
+          //Setting
+          'about': 'About us',
+          'edit': 'Edit account',
+          'Language': 'Language',
+          'Logout': ' Logout',
+
+          //editAcount
+          'appbartext': 'Edit Account',
+          'labelText': 'Phone Nummber',
