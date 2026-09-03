@@ -10,3 +10,15 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
 
+class LogIn extends GetView<LogInControllerImp> {
+  const LogIn({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    LogInControllerImp controller = Get.put(LogInControllerImp());
+    return Scaffold(
+      body: Container(
+        color: AppColor.primaryColorTow,
+        child: Stack(
+          children: [
+            Positioned(
