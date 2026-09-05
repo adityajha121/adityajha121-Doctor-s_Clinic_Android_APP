@@ -202,3 +202,15 @@ class MyTranslations extends Translations {
           'hinText1': 'ادخل الاسم الاول',
 
           'lable2': 'اسم العائلة',
+          'hinText2': 'ادخل اسم العائلة',
+
+          'lable3': 'رقم الهاتف',
+          'hinText3': 'ادخل رقم الهاتف',
+
+          'lable4': 'العمر',
+          'hinText4': 'ادخل عمرك',
+
+          'lable5': 'كلمة المرور',
+          'hinText5': 'ادخل كلمة المرور',
+
+          'bottonSingIn': 'تسجيل دخول',
