@@ -10,3 +10,15 @@ class Onboarding extends GetView<OnboardingControllerImp> {
   const Onboarding({super.key});
 
   @override
+  Widget build(BuildContext context) {
+    Get.put(OnboardingControllerImp());
+
+    return Scaffold(
+      body: Padding(
+        padding: EdgeInsets.symmetric(horizontal: 10.w, vertical: 60.h),
+        child: SafeArea(
+          child: PageView.builder(
+            controller: controller.pageController,
+            onPageChanged: (val) {
+              controller.onPageChanged(val);
+            },
