@@ -190,3 +190,15 @@ class MyTranslations extends Translations {
           'hinTextOne': 'ادخل رقم الهاتف',
           'lableTow': 'كلمة المرور',
           'henTextTow': 'ادخل كلمة المرور',
+          'bottonLogIn': 'تسجيل الدخول ',
+          //////////////
+
+          //pageSingUp
+          'textSingUp': 'انشاء حساب',
+          'body1': 'هل تمتلك حساب',
+          'body2': ' سجل دخول!',
+
+          'lable1': 'الاسم الاول',
+          'hinText1': 'ادخل الاسم الاول',
+
+          'lable2': 'اسم العائلة',
