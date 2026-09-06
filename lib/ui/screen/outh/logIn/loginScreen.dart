@@ -22,3 +22,15 @@ class LogIn extends GetView<LogInControllerImp> {
         child: Stack(
           children: [
             Positioned(
+              top: -100.h,
+              left: -100.w,
+              child: Container(
+                width: 180.w,
+                height: 280.h,
+                decoration: BoxDecoration(
+                  color: AppColor.colorbotton1,
+                  borderRadius: BorderRadius.circular(150.r),
+                ),
+              ),
+            ),
+            Positioned(
