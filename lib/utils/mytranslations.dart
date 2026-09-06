@@ -214,3 +214,15 @@ class MyTranslations extends Translations {
           'hinText5': 'ادخل كلمة المرور',
 
           'bottonSingIn': 'تسجيل دخول',
+          //////////////
+
+          //homePage
+          'textOne': 'اهلا بعودتك',
+          'hintext': 'بحث',
+          'textTow': 'الاقسام',
+          'catTextOne': 'طب اطفال',
+          'catTextTow': 'جراحة ',
+          'catTextThree': 'طبيب قلب',
+          'catTextFour': 'طبيب نفسي',
+          'textThree': 'افضل الاطباء',
+          //Doctors
