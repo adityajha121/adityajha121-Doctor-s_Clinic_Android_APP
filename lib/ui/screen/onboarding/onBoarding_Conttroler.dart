@@ -10,3 +10,15 @@ abstract class OnboardingController extends GetxController {
 }
 
 class OnboardingControllerImp extends OnboardingController {
+  late PageController pageController;
+  int curentPage = 0;
+  @override
+  next() {
+    curentPage++;
+    if (curentPage > onboardingList.length - 1) {
+      Get.offAllNamed(AppRoutes.choseLogInSingIn);
+    } else {
+      pageController.animateToPage(curentPage,
+          duration: const Duration(milliseconds: 900), curve: Curves.easeInOut);
+    }
+  }
