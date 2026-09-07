@@ -226,3 +226,15 @@ class MyTranslations extends Translations {
           'catTextFour': 'طبيب نفسي',
           'textThree': 'افضل الاطباء',
           //Doctors
+
+          "dr_serena": "د. سيرينا غومي",
+          "dr_jorg": "د. جورج خان",
+          "dr_samer": "د. سامر غومي",
+          "dr_kiran": "د. كيران شاكيا",
+          "dr_safa": "د. صفاء شاكيا",
+          "medicine_specialist": "أخصائي طب",
+          "experience": "الخبرة",
+          "patients": "المرضى",
+          "8_years": "٨ سنوات",
+          "5_years": "٥ سنوات",
+          "6_years": "٦ سنوات",
