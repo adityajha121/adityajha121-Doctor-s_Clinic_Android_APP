@@ -22,3 +22,16 @@ class MyApp extends StatelessWidget {
       minTextAdapt: true,
       splitScreenMode: true,
       builder: (context, child) {
+        return GetMaterialApp(
+          locale: Get.deviceLocale,
+          translations: MyTranslations(),
+          debugShowCheckedModeBanner: false,
+          color: Colors.white,
+          theme: ThemeData(),
+          home: const SplashScreen(),
+          routes: routes,
+        );
+      },
+    );
+  }
+}
