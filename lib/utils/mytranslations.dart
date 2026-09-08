@@ -250,3 +250,15 @@ class MyTranslations extends Translations {
           'titel2': 'المواعيد',
           'titel3': 'الملف الشخس',
           'titel4': 'الاعدادات',
+          //////
+
+          //Appointment
+          'textTop': 'مواعيدي',
+          'SearchHinText': 'ابحث على حسب اسم الدكتور',
+          'Data': 'التاريخ',
+          'Time': 'الوقت',
+          'nameDoctor': 'الدكتور',
+          'Id': 'Id',
+          'Diagnosis': 'التشخيص',
+          //////listOne
+          'IdOne': '1',
