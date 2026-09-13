@@ -10,3 +10,15 @@ class CustomPageDoctor extends StatelessWidget {
   final String appBar;
 
   final String image;
+
+  final String textone;
+  final String aboutUsDR;
+  final String bodyaboutUsDR;
+  final String textPatients;
+  final String textExperience;
+  final String textReviews;
+
+  const CustomPageDoctor(
+      {super.key,
+      required this.appBar,
+      required this.image,
