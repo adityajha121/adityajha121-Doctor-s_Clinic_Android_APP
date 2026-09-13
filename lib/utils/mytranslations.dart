@@ -262,3 +262,15 @@ class MyTranslations extends Translations {
           'Diagnosis': 'التشخيص',
           //////listOne
           'IdOne': '1',
+          'doctornameOne': 'د.كيران شاك',
+          'diagnosisOne': 'طبيب قلب',
+          'dataOne': '15/7/2026 ',
+          'timeOne': '01:30 Pm',
+          'statusOne': 'مكتمل',
+          /////ListTow
+          'IdTow': '2',
+          'doctornameTow': 'د.صفا شاك',
+          'diagnosisTow': 'طبيب نفسي',
+          'dataTow': '12/7/2026 ',
+          'timeTow': '01:30 Pm',
+          'statusTow': 'قيد الانتظار',
