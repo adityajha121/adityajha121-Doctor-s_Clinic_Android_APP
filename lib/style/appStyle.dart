@@ -20,3 +20,14 @@ class AppStyle {
   static const TextStyle headlineTow =
       TextStyle(fontSize: 33, color: Colors.white, fontWeight: FontWeight.bold);
 
+  static const TextStyle textone = TextStyle(
+      fontSize: 18,
+      color: Color.fromARGB(255, 138, 139, 140),
+      fontWeight: FontWeight.w600);
+  static const TextStyle textow = TextStyle(
+      fontSize: 17,
+      color: AppColor.primaryColorOne,
+      fontWeight: FontWeight.w700);
+  static const TextStyle textThree =
+      TextStyle(fontSize: 15, color: Colors.black, fontWeight: FontWeight.w600);
+
