@@ -46,3 +46,15 @@ class LogIn extends GetView<LogInControllerImp> {
               ),
             ),
             Padding(
+              padding: EdgeInsets.symmetric(
+                vertical: 70.h,
+                horizontal: 20.w,
+              ),
+              child: ListView(
+                children: [
+                  Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      SizedBox(height: 25.h),
+                      Text(
+                        'SingIn'.tr,
