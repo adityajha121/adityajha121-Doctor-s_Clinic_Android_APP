@@ -9,3 +9,14 @@ import 'package:flutter_screenutil/flutter_screenutil.dart'; // استيراد �
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
+
+  @override
+  State<SplashScreen> createState() => _SplashScreenState();
+}
+
+class _SplashScreenState extends State<SplashScreen> {
+  @override
+  void initState() {
+    super.initState();
+
+    Timer(const Duration(seconds: 7), () {
