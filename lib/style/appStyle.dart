@@ -31,3 +31,14 @@ class AppStyle {
   static const TextStyle textThree =
       TextStyle(fontSize: 15, color: Colors.black, fontWeight: FontWeight.w600);
 
+  static const TextStyle textfour =
+      TextStyle(fontSize: 16, color: Colors.white, fontWeight: FontWeight.w400);
+
+  static const TextStyle textappbar =
+      TextStyle(fontSize: 20, color: Colors.black, fontWeight: FontWeight.w500);
+
+  static const TextStyle text1 = TextStyle(
+      fontSize: 20,
+      fontWeight: FontWeight.w600,
+      color: Color.fromARGB(255, 128, 127, 127));
+}
