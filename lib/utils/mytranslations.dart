@@ -274,3 +274,15 @@ class MyTranslations extends Translations {
           'dataTow': '12/7/2026 ',
           'timeTow': '01:30 Pm',
           'statusTow': 'قيد الانتظار',
+          /////ListThree
+          'IdThree': '3',
+          'doctornameThree': 'د.سيرينا',
+          'diagnosisThree': 'طبيب جراح',
+          'dataThree': '14/7/2026  ',
+          'timeThree': '11:00 Am',
+          'statusThree': 'قيد المعالجة',
+          /////////////
+
+          //pageProfile
+          'text': 'الملف الشخصي',
+          ////listOne
