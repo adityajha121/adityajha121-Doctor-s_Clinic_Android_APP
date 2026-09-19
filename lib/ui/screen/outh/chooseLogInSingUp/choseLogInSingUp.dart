@@ -18,3 +18,13 @@ class ChoseLogInSingIn extends GetView<ChangSingInLogInImp> {
       body: Stack(
         children: [
           Container(
+            decoration: const BoxDecoration(
+                gradient: LinearGradient(colors: [
+              AppColor.primaryColorTow,
+              AppColor.primaryColorOne
+            ], begin: Alignment.topRight, end: Alignment.bottomCenter)),
+          ),
+          Padding(
+            padding: EdgeInsets.symmetric(horizontal: 10.w),
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
