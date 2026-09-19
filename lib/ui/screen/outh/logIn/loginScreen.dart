@@ -58,3 +58,15 @@ class LogIn extends GetView<LogInControllerImp> {
                       SizedBox(height: 25.h),
                       Text(
                         'SingIn'.tr,
+                        style: AppStyle.headline1,
+                      ),
+                      SizedBox(height: 10.h),
+                      Row(
+                        children: [
+                          Text(
+                            'bodyOne'.tr,
+                            style: AppStyle.textone,
+                          ),
+                          InkWell(
+                            onTap: () {
+                              Get.toNamed(AppRoutes.singUp);
