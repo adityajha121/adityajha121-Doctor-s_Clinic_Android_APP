@@ -28,3 +28,13 @@ class ChoseLogInSingIn extends GetView<ChangSingInLogInImp> {
             padding: EdgeInsets.symmetric(horizontal: 10.w),
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Text("Gerda",
+                    style:
+                        GoogleFonts.adamina(textStyle: AppStyle.headlineTow)),
+                SizedBox(
+                  height: 200.h,
+                ),
+                CustomButtonLogSing(
+                  text: 'SingUp'.tr,
+                  backgroundcolor: AppColor.colorbotton1,
