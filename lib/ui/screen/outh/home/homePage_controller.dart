@@ -10,3 +10,15 @@ abstract class HomePageController extends GetxController {
   gotopageDoctorsFive();
   gotopageMakeappointment();
 }
+
+class HomePageControllerImp extends HomePageController {
+  @override
+  gotopageDoctorsOne() {
+    Get.toNamed(AppRoutes.pagesDoctorOne);
+  }
+
+  @override
+  gotopageDoctorsFive() {
+    Get.toNamed(AppRoutes.pagesDoctorFive);
+  }
+
