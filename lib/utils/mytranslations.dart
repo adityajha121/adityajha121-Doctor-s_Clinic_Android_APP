@@ -286,3 +286,15 @@ class MyTranslations extends Translations {
           //pageProfile
           'text': 'الملف الشخصي',
           ////listOne
+          'nameOne': 'د.جورج جوم',
+          'specialtyOne': ' جراحة اعصاب',
+          'hospitalOne': 'مستشفى النور',
+
+          ///ListTow
+          'nameTow': 'د.سيريانا جوم',
+          'specialtyTow': 'طبيب اطفال',
+          'hospitalTow': 'مستشفى النور',
+          //ListThree
+          'nameThree': 'د.صفاء جوم',
+          'specialtyThree': 'طبيب قلب',
+          'hospitalThree': 'مستشفى النور',
