@@ -22,3 +22,15 @@ class CustomPageDoctor extends StatelessWidget {
       {super.key,
       required this.appBar,
       required this.image,
+      required this.textone,
+      required this.aboutUsDR,
+      required this.bodyaboutUsDR,
+      required this.textPatients,
+      required this.textExperience,
+      required this.textReviews});
+
+  @override
+  Widget build(BuildContext context) {
+    MakeAppointmentcontrollerImp controller =
+        Get.put(MakeAppointmentcontrollerImp());
+    return Scaffold(
