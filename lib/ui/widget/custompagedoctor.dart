@@ -34,3 +34,15 @@ class CustomPageDoctor extends StatelessWidget {
     MakeAppointmentcontrollerImp controller =
         Get.put(MakeAppointmentcontrollerImp());
     return Scaffold(
+      appBar: AppBar(
+        title: Center(child: Text(appBar)),
+      ),
+      body: Container(
+        color: AppColor.primaryColorTow,
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 15, vertical: 10),
+          child: SingleChildScrollView(
+            scrollDirection: Axis.horizontal,
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.start,
+              crossAxisAlignment: CrossAxisAlignment.start,
