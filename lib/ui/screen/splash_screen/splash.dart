@@ -20,3 +20,14 @@ class _SplashScreenState extends State<SplashScreen> {
     super.initState();
 
     Timer(const Duration(seconds: 7), () {
+      Get.toNamed(AppRoutes.onboarding);
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      body: Padding(
+        padding: EdgeInsets.symmetric(
+          horizontal: 40.w,
+          vertical: 120.h,
