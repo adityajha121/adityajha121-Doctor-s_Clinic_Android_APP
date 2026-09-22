@@ -6,3 +6,11 @@ List<OnBourdingModel> onboardingList = [
   OnBourdingModel(
     titel: 'onboudingTitelOne'.tr,
     subtitel: 'onboudingSubTitelOne'.tr,
+    image: ImageAseet.onBoardingImageOne,
+  ),
+  OnBourdingModel(
+    titel: 'onboudingTitelTow'.tr,
+    subtitel: 'onboudingSubTitelTow'.tr,
+    image: ImageAseet.onBoardingImageTow,
+  )
+];
