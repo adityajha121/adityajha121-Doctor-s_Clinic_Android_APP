@@ -310,3 +310,19 @@ class MyTranslations extends Translations {
           ///
 
           //Setting
+          'about': 'حول التطبيق',
+          'edit': 'تعديل الحساب',
+          'Language': 'اللغات',
+          'Logout': 'خروج',
+
+          /////////////
+
+          //editAcount
+          'appbartext': 'تعديل الحساب',
+          'labelText': 'رقم الهاتف',
+          'labelTex': 'كلمة المرور',
+
+          'buttonSave': 'حفظ',
+        },
+      };
+}
