@@ -298,3 +298,15 @@ class MyTranslations extends Translations {
           'nameThree': 'د.صفاء جوم',
           'specialtyThree': 'طبيب قلب',
           'hospitalThree': 'مستشفى النور',
+          //ListFour
+          'nameFour': 'د.جورج خام',
+          'specialtyFour': 'طبيب اعصاب',
+          'hospitalFour': 'مستشفى النور',
+          ///////////////
+          //lan
+          'langouge': 'اللغة',
+          'settings': 'الإعدادات',
+          ///////////
+          ///
+
+          //Setting
