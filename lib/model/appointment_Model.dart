@@ -6,3 +6,11 @@ class Appointment {
   final String? id;
   final String? status;
 
+  Appointment(
+      {this.time,
+      this.id,
+      this.doctorname,
+      this.diagnosis,
+      this.data,
+      this.status});
+}
