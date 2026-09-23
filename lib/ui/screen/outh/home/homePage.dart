@@ -10,3 +10,15 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    HomePageControllerImp controller = Get.put(HomePageControllerImp());
+
+    return Scaffold(
+      body: Container(
+        color: AppColor.primaryColorTow,
+        child: ListView(
+          children: [
+            Padding(
+              padding: EdgeInsets.symmetric(vertical: 12.h, horizontal: 12.w),
