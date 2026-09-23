@@ -9,3 +9,14 @@ class CustomBottobn extends GetView<OnboardingControllerImp> {
   const CustomBottobn({super.key});
 
   @override
+  Widget build(BuildContext context) {
+    return Center(
+        child: Stack(children: [
+      Container(
+        height: 55,
+        width: 350,
+        decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(40),
+            color: AppColor.primaryColorTow),
+      ),
+      const SizedBox(
