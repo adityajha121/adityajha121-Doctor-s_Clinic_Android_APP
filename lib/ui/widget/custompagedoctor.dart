@@ -58,3 +58,15 @@ class CustomPageDoctor extends StatelessWidget {
                 SingleChildScrollView(
                   scrollDirection: Axis.horizontal,
                   child: Row(
+                    children: [
+                      Row(
+                        children: [
+                          Container(
+                            decoration: BoxDecoration(
+                                color: AppColor.colorbotton2,
+                                borderRadius: BorderRadius.circular(15)),
+                            height: 60,
+                            width: 120,
+                            child: Row(
+                              children: [
+                                IconButton(
