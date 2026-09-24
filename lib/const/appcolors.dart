@@ -7,3 +7,12 @@ class AppColor {
   static const Color scndryColorDark = Color.fromARGB(255, 26, 178, 254);
 
   static const Color colorbotton1 = Color.fromARGB(255, 109, 217, 209);
+
+  static const Color colorbotton2 = Color.fromARGB(255, 104, 186, 235);
+  static const Color colorbotton3 = Color.fromARGB(255, 137, 106, 235);
+  static const Color colorbotton4 = Color.fromARGB(255, 231, 167, 108);
+
+  static const Color colortext = Color.fromARGB(255, 117, 120, 122);
+  static const Color onBoardingone = Color.fromARGB(255, 126, 173, 241);
+  static const Color onBoardingtow = Color.fromARGB(255, 196, 222, 240);
+}
