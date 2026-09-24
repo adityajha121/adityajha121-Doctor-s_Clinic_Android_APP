@@ -8,3 +8,13 @@ abstract class SingUpController extends GetxController {
 }
 
 class SingUpControllerInp extends SingUpController {
+  @override
+  goTopageLogin() {
+    Get.toNamed(AppRoutes.login);
+  }
+
+  late TextEditingController firsName;
+  late TextEditingController lastName;
+  late TextEditingController phone;
+  late TextEditingController age;
+  late TextEditingController passWord;
