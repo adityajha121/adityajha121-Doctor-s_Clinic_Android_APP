@@ -20,3 +20,14 @@ class CustomBottobn extends GetView<OnboardingControllerImp> {
             color: AppColor.primaryColorTow),
       ),
       const SizedBox(
+        height: 8,
+      ),
+      Container(
+        height: 55,
+        width: 220,
+        decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(40),
+            color: AppColor.onBoardingone),
+        child: MaterialButton(
+          onPressed: () {
+            controller.next();
