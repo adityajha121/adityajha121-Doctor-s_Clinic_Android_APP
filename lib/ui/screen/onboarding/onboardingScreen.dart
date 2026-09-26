@@ -22,3 +22,15 @@ class Onboarding extends GetView<OnboardingControllerImp> {
             onPageChanged: (val) {
               controller.onPageChanged(val);
             },
+            itemCount: onboardingList.length,
+            itemBuilder: (context, i) => Column(
+              children: [
+                SizedBox(height: 40.h),
+                Image.asset(onboardingList[i].image!),
+                SizedBox(height: 30.h),
+                Text(
+                  onboardingList[i].titel!,
+                  style: AppStyle.headlineone,
+                ),
+                SizedBox(height: 20.h),
+                Text(
