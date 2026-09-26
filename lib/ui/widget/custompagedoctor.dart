@@ -70,3 +70,15 @@ class CustomPageDoctor extends StatelessWidget {
                             child: Row(
                               children: [
                                 IconButton(
+                                    onPressed: () {},
+                                    icon: const Icon(
+                                      Icons.voice_chat_rounded,
+                                      color: Colors.white,
+                                      size: 18,
+                                    )),
+                                const Text(
+                                  "Voice Call",
+                                  style: AppStyle.textfour,
+                                )
+                              ],
+                            ),
