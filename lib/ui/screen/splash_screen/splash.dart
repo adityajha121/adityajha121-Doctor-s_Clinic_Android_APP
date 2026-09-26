@@ -31,3 +31,14 @@ class _SplashScreenState extends State<SplashScreen> {
         padding: EdgeInsets.symmetric(
           horizontal: 40.w,
           vertical: 120.h,
+        ),
+        child: Column(
+          children: [
+            Row(
+              children: [
+                Text(
+                  'textTitileOne'.tr,
+                  style: GoogleFonts.acme(
+                    textStyle: AppStyle.headline1.copyWith(fontSize: 28.sp),
+                  ),
+                ),
