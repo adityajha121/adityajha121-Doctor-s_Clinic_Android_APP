@@ -22,3 +22,15 @@ class OnboardingControllerImp extends OnboardingController {
           duration: const Duration(milliseconds: 900), curve: Curves.easeInOut);
     }
   }
+
+  @override
+  onPageChanged(int index) {
+    update();
+  }
+
+  @override
+  void onInit() {
+    pageController = PageController();
+    super.onInit();
+  }
+}
