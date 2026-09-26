@@ -22,3 +22,15 @@ class HomePageControllerImp extends HomePageController {
     Get.toNamed(AppRoutes.pagesDoctorFive);
   }
 
+  @override
+  gotopageDoctorsFour() {
+    Get.toNamed(AppRoutes.pagesDoctorFour);
+  }
+
+  @override
+  gotopageDoctorsThree() {
+    Get.toNamed(AppRoutes.pagesDoctorThree);
+  }
+
+  @override
+  gotopageDoctorsTow() {
