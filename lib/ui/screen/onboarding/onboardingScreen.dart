@@ -34,3 +34,16 @@ class Onboarding extends GetView<OnboardingControllerImp> {
                 ),
                 SizedBox(height: 20.h),
                 Text(
+                  onboardingList[i].subtitel!,
+                  style: AppStyle.bodylineone,
+                ),
+                SizedBox(height: 70.h),
+                const CustomBottobn(),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
