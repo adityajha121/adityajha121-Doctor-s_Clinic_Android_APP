@@ -70,3 +70,15 @@ class LogIn extends GetView<LogInControllerImp> {
                           InkWell(
                             onTap: () {
                               Get.toNamed(AppRoutes.singUp);
+                            },
+                            child: Text(
+                              'bodyTow'.tr,
+                              style: AppStyle.textow,
+                            ),
+                          )
+                        ],
+                      ),
+                      SizedBox(height: 32.h),
+                      CustomTextFormField(
+                        mycontrollrt: controller.phone,
+                        label: 'lableOne'.tr,
