@@ -9,3 +9,14 @@ import 'package:doctors_clinic/ui/screen/outh/appountment/makeAppointment_contro
 class MakeAppointment extends StatelessWidget {
   const MakeAppointment({super.key});
 
+  @override
+  Widget build(BuildContext context) {
+    final MakeAppointmentcontrollerImp controller =
+        Get.put(MakeAppointmentcontrollerImp());
+
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Make Appointment'),
+        backgroundColor: AppColor.primaryColorTow,
+      ),
+      body: Container(
