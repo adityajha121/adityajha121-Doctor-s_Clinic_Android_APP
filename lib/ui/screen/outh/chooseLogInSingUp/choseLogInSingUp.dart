@@ -38,3 +38,13 @@ class ChoseLogInSingIn extends GetView<ChangSingInLogInImp> {
                 CustomButtonLogSing(
                   text: 'SingUp'.tr,
                   backgroundcolor: AppColor.colorbotton1,
+                  onPressed: () {
+                    controller.goToPageSingUp();
+                  },
+                ),
+                SizedBox(
+                  height: 16.h,
+                ),
+                CustomButtonLogSing(
+                  text: 'LogIn'.tr,
+                  backgroundcolor: AppColor.primaryColorOne,
