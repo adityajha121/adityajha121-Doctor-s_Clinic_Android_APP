@@ -20,3 +20,14 @@ class MakeAppointment extends StatelessWidget {
         backgroundColor: AppColor.primaryColorTow,
       ),
       body: Container(
+        padding: EdgeInsets.symmetric(horizontal: 10.w, vertical: 10.h),
+        color: AppColor.primaryColorTow,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const Text("July", style: AppStyle.textThree),
+            SizedBox(height: 16.h),
+            Obx(() {
+              return Row(
+                mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                children: controller.availableDates.map((dateInfo) {
