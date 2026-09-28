@@ -9,3 +9,14 @@ class EditAccount extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final TextEditingController phonController = TextEditingController();
+    final TextEditingController passWordController = TextEditingController();
+    return Scaffold(
+        appBar: AppBar(
+          backgroundColor: AppColor.primaryColorTow,
+          title: Text(
+            'appbartext'.tr,
+            style: AppStyle.textappbar,
+          ),
+        ),
+        body: Container(
