@@ -10,3 +10,15 @@ import 'package:get/get.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class SingUp extends StatelessWidget {
+  const SingUp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    SingUpControllerInp controller = Get.put(SingUpControllerInp());
+    return Scaffold(
+      body: Container(
+        color: AppColor.primaryColorTow,
+        child: Stack(
+          children: [
+            Positioned(
+              top: -100.h,
