@@ -31,3 +31,14 @@ class MakeAppointment extends StatelessWidget {
               return Row(
                 mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                 children: controller.availableDates.map((dateInfo) {
+                  bool isSelected =
+                      controller.selectedDate.value == dateInfo["date"];
+                  return GestureDetector(
+                    onTap: () => controller.selectDate(dateInfo["date"]!),
+                    child: Column(
+                      children: [
+                        Container(
+                          padding: EdgeInsets.all(8.w),
+                          decoration: BoxDecoration(
+                            color: isSelected
+                                ? AppColor.primaryColorOne
