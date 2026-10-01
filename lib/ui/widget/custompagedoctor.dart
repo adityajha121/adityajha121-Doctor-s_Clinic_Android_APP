@@ -94,3 +94,15 @@ class CustomPageDoctor extends StatelessWidget {
                             width: 120,
                             child: Row(
                               children: [
+                                IconButton(
+                                    onPressed: () {},
+                                    icon: const Icon(
+                                      Icons.video_call,
+                                      color: Colors.white,
+                                      size: 18,
+                                    )),
+                                const Text(
+                                  "Video Call",
+                                  style: AppStyle.textfour,
+                                )
+                              ],
