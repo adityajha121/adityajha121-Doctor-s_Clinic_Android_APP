@@ -42,3 +42,14 @@ class _SplashScreenState extends State<SplashScreen> {
                     textStyle: AppStyle.headline1.copyWith(fontSize: 28.sp),
                   ),
                 ),
+                Text(
+                  'textTitileTow'.tr,
+                  style: GoogleFonts.acme(
+                    textStyle: AppStyle.headline2.copyWith(fontSize: 28.sp),
+                  ),
+                ),
+              ],
+            ),
+            Center(
+              child: Text(
+                'textTitileThree'.tr,
