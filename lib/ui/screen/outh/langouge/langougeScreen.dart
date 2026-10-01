@@ -8,3 +8,13 @@ class Langouge extends StatelessWidget {
   const Langouge({super.key});
 
   @override
+  Widget build(BuildContext context) {
+    final LocaleController localeController = Get.put(LocaleController());
+
+    return Scaffold(
+      appBar: AppBar(
+        backgroundColor: AppColor.primaryColorTow,
+        title: Text(
+          'langouge'.tr,
+          style: AppStyle.bodylineTow,
+        ),
