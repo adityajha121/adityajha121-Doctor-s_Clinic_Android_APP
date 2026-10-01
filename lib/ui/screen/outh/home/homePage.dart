@@ -34,3 +34,15 @@ class HomePage extends StatelessWidget {
                     children: [
                       Expanded(
                         child: TextFormField(
+                          decoration: InputDecoration(
+                            hintText: 'hintext'.tr,
+                            border: OutlineInputBorder(
+                              borderSide: BorderSide.none,
+                              borderRadius: BorderRadius.circular(22.r),
+                            ),
+                            filled: true,
+                            fillColor: Colors.white,
+                          ),
+                        ),
+                      ),
+                      SizedBox(width: 10.w),
