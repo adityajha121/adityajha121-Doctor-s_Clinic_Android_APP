@@ -9,3 +9,14 @@ abstract class SettingController extends GetxController {
   goTopPageAboutUs();
   goTopPagelangouge();
 }
+
+class SettingControllerImp extends SettingController {
+  @override
+  logout() {
+    myServices.sharedPreferences.clear();
+    Get.offAllNamed(AppRoutes.login);
+  }
+
+  @override
+  goToPageEditAccount() {
+    Get.toNamed(AppRoutes.editAccount);
