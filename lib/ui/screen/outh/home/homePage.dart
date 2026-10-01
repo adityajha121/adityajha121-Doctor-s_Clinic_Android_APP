@@ -46,3 +46,15 @@ class HomePage extends StatelessWidget {
                         ),
                       ),
                       SizedBox(width: 10.w),
+                      Container(
+                        decoration: BoxDecoration(
+                          color: AppColor.primaryColorOne,
+                          borderRadius: BorderRadius.circular(30.r),
+                        ),
+                        child: IconButton(
+                          onPressed: () {},
+                          icon: const Icon(Icons.search,
+                              size: 25, color: Colors.white),
+                        ),
+                      ),
+                    ],
