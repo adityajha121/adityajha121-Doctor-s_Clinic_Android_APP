@@ -64,3 +64,16 @@ class _SplashScreenState extends State<SplashScreen> {
               style: AppStyle.bodylineone.copyWith(
                 fontSize: 14.sp,
               ),
+              textAlign: TextAlign.center,
+            ),
+            const SizedBox(height: 30),
+            CircleAvatar(
+              radius: 150.w,
+              backgroundImage: const AssetImage(ImageAseet.splash),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
