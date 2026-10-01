@@ -53,3 +53,14 @@ class _SplashScreenState extends State<SplashScreen> {
             Center(
               child: Text(
                 'textTitileThree'.tr,
+                style: GoogleFonts.acme(
+                  textStyle: AppStyle.headline1.copyWith(fontSize: 32.sp),
+                ),
+              ),
+            ),
+            const SizedBox(height: 10),
+            Text(
+              'textBody'.tr,
+              style: AppStyle.bodylineone.copyWith(
+                fontSize: 14.sp,
+              ),
