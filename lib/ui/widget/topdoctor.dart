@@ -9,3 +9,14 @@ class TopDocdor extends StatelessWidget {
   final String textFive;
   final String textSix;
   final IconData? icon;
+
+  final ImageProvider<Object>? backgroundImage;
+  const TopDocdor({
+    super.key,
+    required this.textone,
+    required this.texttow,
+    required this.textThree,
+    required this.textFour,
+    required this.textFive,
+    required this.textSix,
+    this.icon,
