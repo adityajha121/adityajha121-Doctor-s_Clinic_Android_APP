@@ -82,3 +82,15 @@ class LogIn extends GetView<LogInControllerImp> {
                       CustomTextFormField(
                         mycontrollrt: controller.phone,
                         label: 'lableOne'.tr,
+                        hintext: 'hinTextOne'.tr,
+                      ),
+                      SizedBox(height: 15.h),
+                      CustomTextFormField(
+                        mycontrollrt: controller.passWord,
+                        label: 'lableOne'.tr,
+                        hintext: 'hinTextTow'.tr,
+                      ),
+                      SizedBox(height: 15.h),
+                      CustomButtonLogSing(
+                        text: 'bottonLogIn'.tr,
+                        backgroundcolor: AppColor.primaryColorOne,
