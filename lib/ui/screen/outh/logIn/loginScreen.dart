@@ -94,3 +94,18 @@ class LogIn extends GetView<LogInControllerImp> {
                       CustomButtonLogSing(
                         text: 'bottonLogIn'.tr,
                         backgroundcolor: AppColor.primaryColorOne,
+                        onPressed: () {
+                          Get.toNamed(AppRoutes.homePage);
+                        },
+                      )
+                    ],
+                  )
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
