@@ -1,0 +1,12 @@
+import 'package:doctors_clinic/const/appcolors.dart';
+import 'package:doctors_clinic/ui/screen/outh/appountment/appointments_controller.dart';
+import 'package:doctors_clinic/style/appStyle.dart';
+import 'package:flutter/material.dart';
+import 'package:get/get.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+
+class Appointmentspage extends StatelessWidget {
+  final TextEditingController searchController = TextEditingController();
+  final SearhController searchCtrl = Get.put(SearhController());
+
+  Appointmentspage({super.key});
