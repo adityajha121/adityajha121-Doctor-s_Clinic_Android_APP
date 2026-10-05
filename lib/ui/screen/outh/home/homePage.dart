@@ -58,3 +58,15 @@ class HomePage extends StatelessWidget {
                         ),
                       ),
                     ],
+                  ),
+                  SizedBox(height: 30.h),
+                  Text('textTow'.tr, style: AppStyle.text1),
+                  SizedBox(height: 30.h),
+                  SingleChildScrollView(
+                    scrollDirection: Axis.horizontal,
+                    child: Row(
+                      children: [
+                        Category(
+                          text: 'catTextOne'.tr,
+                          backgroundImage: const AssetImage(ImageAseet.iconOne),
+                        ),
