@@ -1,0 +1,11 @@
+import 'package:doctors_clinic/ui/screen/outh/profile/profileList.dart';
+import 'package:doctors_clinic/style/appStyle.dart';
+import 'package:flutter/material.dart';
+import 'package:doctors_clinic/const/appcolors.dart';
+import 'package:get/get.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+
+class Profile extends StatelessWidget {
+  const Profile({super.key});
+
+  @override
