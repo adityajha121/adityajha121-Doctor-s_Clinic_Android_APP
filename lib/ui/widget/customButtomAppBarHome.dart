@@ -8,3 +8,13 @@ class CustomButtomAppBarHome extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    return GetBuilder<HomeScreenControllerImp>(
+      builder: (controller) => BottomAppBar(
+        height: 70,
+        color: Colors.white,
+        shape: const CircularNotchedRectangle(),
+        notchMargin: 10,
+        child: SingleChildScrollView(
+          scrollDirection: Axis.horizontal,
+          child: Row(
+            children: [
