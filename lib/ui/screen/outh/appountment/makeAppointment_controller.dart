@@ -20,3 +20,14 @@ abstract class AppointmentController extends GetxController {
     "2:50 PM",
   ];
 }
+
+class MakeAppointmentcontrollerImp extends AppointmentController {
+  Rx<String?> selectedDate = Rx<String?>(null);
+  Rx<String?> selectedTime = Rx<String?>(null);
+
+  void selectDate(String date) {
+    selectedDate.value = date;
+  }
+
+  void selectTime(String time) {
+    selectedTime.value = time;
