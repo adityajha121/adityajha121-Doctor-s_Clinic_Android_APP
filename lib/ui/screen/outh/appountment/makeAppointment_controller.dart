@@ -9,3 +9,14 @@ abstract class AppointmentController extends GetxController {
     {"date": "16", "day": "Fri"},
     {"date": "17", "day": "Sat"},
     {"date": "18", "day": "Sun"},
+    {"date": "19", "day": "Mon"},
+  ];
+
+  final List<String> availableTimes = [
+    "10:10 AM",
+    "10:30 AM",
+    "10:40 AM",
+    "20:10 PM",
+    "2:50 PM",
+  ];
+}
