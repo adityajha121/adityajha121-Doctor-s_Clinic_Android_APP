@@ -10,3 +10,15 @@ class Appointmentspage extends StatelessWidget {
   final SearhController searchCtrl = Get.put(SearhController());
 
   Appointmentspage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(
+          'textTop'.tr,
+          style: AppStyle.textappbar.copyWith(fontSize: 20.sp),
+        ),
+        backgroundColor: AppColor.primaryColorTow,
+      ),
+      body: Container(
