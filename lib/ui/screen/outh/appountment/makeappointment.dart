@@ -64,3 +64,14 @@ class MakeAppointment extends StatelessWidget {
                                 : Colors.black,
                             fontSize: 14.sp,
                           ),
+                        ),
+                      ],
+                    ),
+                  );
+                }).toList(),
+              );
+            }),
+            SizedBox(height: 32.h),
+            const Text("Select a time slot:", style: AppStyle.textThree),
+            SizedBox(height: 12.h),
+            Obx(() {
