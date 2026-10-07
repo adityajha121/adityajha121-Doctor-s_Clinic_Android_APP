@@ -53,3 +53,14 @@ class MakeAppointment extends StatelessWidget {
                               fontWeight: FontWeight.bold,
                               color: isSelected ? Colors.white : Colors.black,
                             ),
+                          ),
+                        ),
+                        SizedBox(height: 4.h),
+                        Text(
+                          dateInfo["day"]!,
+                          style: TextStyle(
+                            color: isSelected
+                                ? AppColor.primaryColorOne
+                                : Colors.black,
+                            fontSize: 14.sp,
+                          ),
