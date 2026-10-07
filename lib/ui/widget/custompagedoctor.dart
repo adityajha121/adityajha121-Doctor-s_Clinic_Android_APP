@@ -106,3 +106,15 @@ class CustomPageDoctor extends StatelessWidget {
                                   style: AppStyle.textfour,
                                 )
                               ],
+                            ),
+                          ),
+                          const SizedBox(
+                            width: 8,
+                          ),
+                          Container(
+                            decoration: BoxDecoration(
+                                color: AppColor.colorbotton4,
+                                borderRadius: BorderRadius.circular(15)),
+                            height: 60,
+                            width: 120,
+                            child: Row(
