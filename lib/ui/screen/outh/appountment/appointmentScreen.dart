@@ -22,3 +22,15 @@ class Appointmentspage extends StatelessWidget {
         backgroundColor: AppColor.primaryColorTow,
       ),
       body: Container(
+        color: AppColor.primaryColorTow,
+        child: Center(
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.start,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Padding(
+                padding: EdgeInsets.symmetric(horizontal: 15.w, vertical: 15.h),
+                child: Row(
+                  children: [
+                    Expanded(
+                      child: TextField(
