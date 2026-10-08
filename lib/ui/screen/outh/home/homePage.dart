@@ -70,3 +70,15 @@ class HomePage extends StatelessWidget {
                           text: 'catTextOne'.tr,
                           backgroundImage: const AssetImage(ImageAseet.iconOne),
                         ),
+                        SizedBox(width: 10.w),
+                        Category(
+                          text: 'catTextTow'.tr,
+                          backgroundImage: const AssetImage(ImageAseet.iconTow),
+                        ),
+                        SizedBox(width: 10.w),
+                        Category(
+                          text: 'catTextThree'.tr,
+                          backgroundImage:
+                              const AssetImage(ImageAseet.iconThree),
+                        ),
+                        SizedBox(width: 10.w),
