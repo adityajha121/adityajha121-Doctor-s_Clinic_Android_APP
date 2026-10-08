@@ -118,3 +118,15 @@ class CustomPageDoctor extends StatelessWidget {
                             height: 60,
                             width: 120,
                             child: Row(
+                              children: [
+                                IconButton(
+                                    onPressed: () {},
+                                    icon: const Icon(
+                                      Icons.message_outlined,
+                                      color: Colors.white,
+                                      size: 18,
+                                    )),
+                                const Text(
+                                  "Message",
+                                  style: AppStyle.textfour,
+                                )
