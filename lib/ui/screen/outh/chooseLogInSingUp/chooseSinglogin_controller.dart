@@ -7,3 +7,13 @@ abstract class ChangSingInLogIn extends GetxController {
 }
 
 class ChangSingInLogInImp extends ChangSingInLogIn {
+  @override
+  goToPageSingUp() {
+    Get.toNamed(AppRoutes.singUp);
+  }
+
+  @override
+  goTopageLogIn() {
+    Get.toNamed(AppRoutes.login);
+  }
+}
