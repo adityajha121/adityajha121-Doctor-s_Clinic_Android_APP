@@ -9,3 +9,14 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class AboutUs extends StatelessWidget {
   const AboutUs({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        backgroundColor: AppColor.primaryColorTow,
+        title: Text(
+          "Your Healthcare",
+          style: AppStyle.textow.copyWith(fontSize: 20.sp),
+        ),
+      ),
