@@ -28,3 +28,15 @@ class CustomTextFormField extends StatelessWidget {
               style: AppStyle.textone,
             ),
             hintText: hintext,
+            hintStyle: AppStyle.bodylineone,
+            contentPadding:
+                const EdgeInsets.symmetric(vertical: 6, horizontal: 10),
+          ),
+        ),
+        const SizedBox(
+          height: 20,
+        ),
+      ],
+    );
+  }
+}
