@@ -18,3 +18,13 @@ class CustomTextFormField extends StatelessWidget {
       children: [
         const SizedBox(
           height: 10,
+        ),
+        TextFormField(
+          controller: mycontrollrt,
+          decoration: InputDecoration(
+            border: const OutlineInputBorder(),
+            label: Text(
+              label,
+              style: AppStyle.textone,
+            ),
+            hintText: hintext,
