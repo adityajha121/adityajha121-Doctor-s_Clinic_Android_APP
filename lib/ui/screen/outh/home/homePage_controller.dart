@@ -34,3 +34,16 @@ class HomePageControllerImp extends HomePageController {
 
   @override
   gotopageDoctorsTow() {
+    Get.toNamed(AppRoutes.pagesDoctorTow);
+  }
+
+  @override
+  gotopageMakeappointment() {
+    Get.toNamed(AppRoutes.makeAppointment);
+  }
+
+  @override
+  gotopageCountDoctors() {
+    Get.toNamed(AppRoutes.pagesdoctor);
+  }
+}
