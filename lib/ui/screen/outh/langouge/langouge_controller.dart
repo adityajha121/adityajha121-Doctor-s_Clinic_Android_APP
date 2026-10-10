@@ -6,3 +6,11 @@ class LocaleController extends GetxController {
 
   void changeLanguage(String langCode) {
     if (langCode == 'ar') {
+      Get.updateLocale(Locale('ar', 'Ar'));
+      language.value = 'ar';
+    } else {
+      Get.updateLocale(Locale('en', 'En'));
+      language.value = 'en';
+    }
+  }
+}
