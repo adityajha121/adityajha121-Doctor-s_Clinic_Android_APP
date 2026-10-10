@@ -20,3 +20,14 @@ class TopDocdor extends StatelessWidget {
     required this.textFive,
     required this.textSix,
     this.icon,
+    this.backgroundImage,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return SingleChildScrollView(
+      scrollDirection: Axis.horizontal,
+      child: Center(
+        child: Container(
+          height: 225,
+          decoration: BoxDecoration(
