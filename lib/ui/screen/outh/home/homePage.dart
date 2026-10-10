@@ -82,3 +82,15 @@ class HomePage extends StatelessWidget {
                               const AssetImage(ImageAseet.iconThree),
                         ),
                         SizedBox(width: 10.w),
+                        Category(
+                          text: 'catTextFour'.tr,
+                          backgroundImage:
+                              const AssetImage(ImageAseet.iconFour),
+                        ),
+                      ],
+                    ),
+                  ),
+                  SizedBox(height: 30.h),
+                  Text('textThree'.tr, style: AppStyle.text1),
+                  SizedBox(height: 30.h),
+                  SingleChildScrollView(
