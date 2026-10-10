@@ -18,3 +18,13 @@ class SingUpControllerInp extends SingUpController {
   late TextEditingController phone;
   late TextEditingController age;
   late TextEditingController passWord;
+  @override
+  singUp() {}
+
+  @override
+  void onInit() {
+    firsName = TextEditingController();
+    lastName = TextEditingController();
+    phone = TextEditingController();
+    age = TextEditingController();
+    passWord = TextEditingController();
