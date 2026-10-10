@@ -94,3 +94,15 @@ class HomePage extends StatelessWidget {
                   Text('textThree'.tr, style: AppStyle.text1),
                   SizedBox(height: 30.h),
                   SingleChildScrollView(
+                    scrollDirection: Axis.horizontal,
+                    child: Row(
+                      children: [
+                        InkWell(
+                          onTap: () => controller.gotopageDoctorsOne(),
+                          child: TopDocdor(
+                            textone: 'dr_serena'.tr,
+                            texttow: 'medicine_specialist'.tr,
+                            icon: Icons.star,
+                            textThree: 'experience'.tr,
+                            textFour: '8_years'.tr,
+                            textFive: 'patients'.tr,
