@@ -20,3 +20,15 @@ class SettingControllerImp extends SettingController {
   @override
   goToPageEditAccount() {
     Get.toNamed(AppRoutes.editAccount);
+  }
+
+  @override
+  goTopPageAboutUs() {
+    Get.toNamed(AppRoutes.aboutUs);
+  }
+
+  @override
+  goTopPagelangouge() {
+    Get.toNamed(AppRoutes.language);
+  }
+}
