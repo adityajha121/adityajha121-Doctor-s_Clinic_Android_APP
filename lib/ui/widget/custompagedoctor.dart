@@ -130,3 +130,15 @@ class CustomPageDoctor extends StatelessWidget {
                                   "Message",
                                   style: AppStyle.textfour,
                                 )
+                              ],
+                            ),
+                          ),
+                        ],
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(
+                  height: 15,
+                ),
+                const Text(
