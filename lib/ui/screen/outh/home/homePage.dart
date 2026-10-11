@@ -106,3 +106,15 @@ class HomePage extends StatelessWidget {
                             textThree: 'experience'.tr,
                             textFour: '8_years'.tr,
                             textFive: 'patients'.tr,
+                            textSix: '2_07k'.tr,
+                            backgroundImage: AssetImage(ImageAseet.doctorOne),
+                          ),
+                        ),
+                        SizedBox(width: 20.w),
+                        InkWell(
+                          onTap: () => controller.gotopageDoctorsOne(),
+                          child: TopDocdor(
+                            textone: 'dr_serena'.tr,
+                            texttow: 'medicine_specialist'.tr,
+                            icon: Icons.star,
+                            textThree: "Experience",
