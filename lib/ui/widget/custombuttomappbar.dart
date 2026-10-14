@@ -8,3 +8,13 @@ class CustomButtomAPPBar extends StatelessWidget {
 
   final bool active;
   const CustomButtomAPPBar({
+    super.key,
+    this.onPressed,
+    this.icon,
+    required this.textButtom,
+    required this.active,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialButton(
