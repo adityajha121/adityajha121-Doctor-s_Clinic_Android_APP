@@ -18,3 +18,13 @@ class CustomButtomAPPBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialButton(
+      onPressed: onPressed,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Icon(
+            icon,
+            color: active == true ? AppColor.primaryColorOne : Colors.grey[600],
+          ),
+          Text(
+            textButtom,
