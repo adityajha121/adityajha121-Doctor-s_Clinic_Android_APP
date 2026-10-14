@@ -7,3 +7,12 @@ class ContectItem extends StatelessWidget {
   const ContectItem({super.key, required this.icon, required this.text});
 
   @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 15, horizontal: 15),
+      child: Row(children: [
+        Icon(
+          icon,
+          color: const Color.fromARGB(255, 82, 80, 80),
+        ),
+        const SizedBox(
