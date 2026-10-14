@@ -7,3 +7,12 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
 abstract class HomeScreenController extends GetxController {
+  changePage(int currentPage);
+  gotopageDoctors();
+}
+
+class HomeScreenControllerImp extends HomeScreenController {
+  int currentPage = 0;
+  List<Widget> listPage = [
+    const HomePage(),
+    Appointmentspage(),
