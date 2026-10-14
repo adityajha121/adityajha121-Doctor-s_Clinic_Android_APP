@@ -10,3 +10,15 @@ class Setting extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    SettingControllerImp controller = Get.put(SettingControllerImp());
+
+    return Scaffold(
+      body: Container(
+        color: AppColor.primaryColorTow,
+        child: ListView(
+          children: [
+            Stack(
+              clipBehavior: Clip.none,
+              alignment: Alignment.center,
+              children: [
+                Container(
