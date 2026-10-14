@@ -9,3 +9,14 @@ abstract class LogInController extends GetxController {
 
 class LogInControllerImp extends LogInController {
   @override
+  goToSingup() {
+    Get.toNamed(AppRoutes.singUp);
+  }
+
+  late TextEditingController phone;
+  late TextEditingController passWord;
+  @override
+  login() {}
+
+  @override
+  void onInit() {
