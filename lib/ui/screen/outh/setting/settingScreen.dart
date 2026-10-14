@@ -22,3 +22,15 @@ class Setting extends StatelessWidget {
               alignment: Alignment.center,
               children: [
                 Container(
+                  height: Get.width / 2,
+                  color: AppColor.primaryColorOne,
+                ),
+              ],
+            ),
+            SizedBox(height: 100.h),
+            Container(
+              color: Colors.white,
+              padding: EdgeInsets.symmetric(horizontal: 10.w),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
