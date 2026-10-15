@@ -20,3 +20,14 @@ class AboutUs extends StatelessWidget {
           style: AppStyle.textow.copyWith(fontSize: 20.sp),
         ),
       ),
+      body: Container(
+        color: AppColor.primaryColorTow,
+        child: SafeArea(
+          child: SingleChildScrollView(
+            padding: EdgeInsets.all(10.w),
+            child: AnimatedOpacity(
+              opacity: 1.0,
+              duration: const Duration(milliseconds: 800),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
