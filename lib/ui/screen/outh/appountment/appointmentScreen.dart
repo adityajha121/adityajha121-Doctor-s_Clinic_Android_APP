@@ -34,3 +34,15 @@ class Appointmentspage extends StatelessWidget {
                   children: [
                     Expanded(
                       child: TextField(
+                        controller: searchController,
+                        decoration: InputDecoration(
+                          hintText: 'SearchHinText'.tr,
+                          border: OutlineInputBorder(
+                            borderRadius: BorderRadius.circular(12.r),
+                          ),
+                          filled: true,
+                          fillColor: Colors.white,
+                        ),
+                      ),
+                    ),
+                    SizedBox(width: 10.w),
