@@ -34,3 +34,15 @@ class SingUp extends StatelessWidget {
             ),
             Positioned(
               bottom: -100.h,
+              right: -100.w,
+              child: Container(
+                width: 180.w,
+                height: 280.h,
+                decoration: BoxDecoration(
+                  color: AppColor.primaryColorOne,
+                  borderRadius: BorderRadius.circular(150.r),
+                ),
+              ),
+            ),
+            Padding(
+              padding: EdgeInsets.symmetric(
