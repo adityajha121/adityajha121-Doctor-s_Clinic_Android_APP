@@ -16,3 +16,12 @@ class HomeScreenControllerImp extends HomeScreenController {
   List<Widget> listPage = [
     const HomePage(),
     Appointmentspage(),
+    const Profile(),
+    const Setting(),
+  ];
+  List bottomappBar = [
+    {"titel": 'titel1'.tr, "icon": Icons.home_outlined},
+    {"titel": 'titel2'.tr, "icon": Icons.notifications_active_outlined},
+    {"titel": 'titel3'.tr, "icon": Icons.person_2_outlined},
+    {"titel": 'titel4'.tr, "icon": Icons.settings_outlined},
+  ];
