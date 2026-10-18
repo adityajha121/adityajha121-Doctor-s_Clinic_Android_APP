@@ -22,3 +22,16 @@ class CustomButtonLogSing extends StatelessWidget {
             borderRadius: BorderRadius.circular(15),
             border: Border.all(color: const Color.fromARGB(255, 219, 219, 219)),
             color: backgroundcolor),
+        child: MaterialButton(
+          onPressed: onPressed,
+          child: Center(
+            child: Text(
+              text,
+              style: AppStyle.textButtonStyle,
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
