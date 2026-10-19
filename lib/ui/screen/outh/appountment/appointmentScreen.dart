@@ -58,3 +58,15 @@ class Appointmentspage extends StatelessWidget {
                         ),
                       ),
                       child: Icon(
+                        Icons.search,
+                        color: AppColor.colortext,
+                        size: 24.sp,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              Obx(
+                () => Padding(
+                  padding: EdgeInsets.all(9.w),
+                  child: ListView.builder(
