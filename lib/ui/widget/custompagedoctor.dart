@@ -142,3 +142,15 @@ class CustomPageDoctor extends StatelessWidget {
                   height: 15,
                 ),
                 const Text(
+                  "Medicine& Heart Spelist",
+                  style: AppStyle.textThree,
+                ),
+                Text(
+                  textone,
+                  style: AppStyle.bodylineTow,
+                ),
+                const SizedBox(
+                  height: 5,
+                ),
+                const Row(
+                  mainAxisAlignment: MainAxisAlignment.start,
