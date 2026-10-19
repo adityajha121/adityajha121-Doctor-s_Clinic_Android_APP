@@ -9,3 +9,14 @@ class Profile extends StatelessWidget {
   const Profile({super.key});
 
   @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: AppColor.primaryColorTow,
+      appBar: AppBar(
+        backgroundColor: AppColor.primaryColorTow,
+        title: Text(
+          'text'.tr,
+          style: AppStyle.textappbar,
+        ),
+      ),
+      body: Padding(
