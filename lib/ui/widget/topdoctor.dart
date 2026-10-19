@@ -42,3 +42,14 @@ class TopDocdor extends StatelessWidget {
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.start,
                   crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      textone,
+                      style: AppStyle.textThree,
+                    ),
+                    Text(
+                      texttow,
+                      style: AppStyle.bodylineTow,
+                    ),
+                    const SizedBox(
+                      height: 10,
