@@ -46,3 +46,15 @@ class Appointmentspage extends StatelessWidget {
                       ),
                     ),
                     SizedBox(width: 10.w),
+                    ElevatedButton(
+                      onPressed: () {
+                        searchCtrl.search(searchController.text);
+                      },
+                      style: ElevatedButton.styleFrom(
+                        backgroundColor: Colors.white,
+                        padding: EdgeInsets.all(16.r),
+                        shape: RoundedRectangleBorder(
+                          borderRadius: BorderRadius.circular(10.r),
+                        ),
+                      ),
+                      child: Icon(
