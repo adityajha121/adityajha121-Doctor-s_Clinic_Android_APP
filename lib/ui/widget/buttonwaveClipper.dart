@@ -6,3 +6,12 @@ class ButtonwaveClipper extends CustomClipper<Path> {
     Path path = Path();
     path.moveTo(0, 40);
     path.quadraticBezierTo(size.width / 2, 0, size.width, 40);
+    path.lineTo(size.width, size.height);
+    path.lineTo(0, size.height);
+    path.close();
+    return path;
+  }
+
+  @override
+  bool shouldReclip(CustomClipper<Path> oldClipper) => false;
+}
