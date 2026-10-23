@@ -70,3 +70,15 @@ class Appointmentspage extends StatelessWidget {
                 () => Padding(
                   padding: EdgeInsets.all(9.w),
                   child: ListView.builder(
+                    shrinkWrap: true,
+                    physics: const NeverScrollableScrollPhysics(),
+                    itemCount: searchCtrl.filteredAppointments.length,
+                    itemBuilder: (context, index) {
+                      final appt = searchCtrl.filteredAppointments[index];
+                      return Padding(
+                        padding: EdgeInsets.symmetric(
+                            horizontal: 5.w, vertical: 10.h),
+                        child: Container(
+                          height: 140.h,
+                          width: 215.w,
+                          decoration: BoxDecoration(
