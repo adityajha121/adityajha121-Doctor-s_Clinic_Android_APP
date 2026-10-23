@@ -20,3 +20,14 @@ class Profile extends StatelessWidget {
         ),
       ),
       body: Padding(
+        padding: EdgeInsets.only(top: 20.h),
+        child: ListView.builder(
+          itemCount: doctorProfilelist.length,
+          itemBuilder: (context, index) {
+            return Column(
+              children: [
+                Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Card(
+                      margin: EdgeInsets.symmetric(vertical: 10.h),
