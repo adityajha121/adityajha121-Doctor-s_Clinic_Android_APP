@@ -75,3 +75,14 @@ class MakeAppointment extends StatelessWidget {
             const Text("Select a time slot:", style: AppStyle.textThree),
             SizedBox(height: 12.h),
             Obx(() {
+              return Wrap(
+                spacing: 12.w,
+                runSpacing: 12.h,
+                children: controller.availableTimes.map((time) {
+                  bool isSelected = controller.selectedTime.value == time;
+                  return GestureDetector(
+                    onTap: () => controller.selectTime(time),
+                    child: Container(
+                      padding: EdgeInsets.symmetric(
+                        horizontal: 16.w,
+                        vertical: 10.h,
