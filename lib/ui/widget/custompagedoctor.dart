@@ -154,3 +154,15 @@ class CustomPageDoctor extends StatelessWidget {
                 ),
                 const Row(
                   mainAxisAlignment: MainAxisAlignment.start,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Icon(
+                      Icons.star,
+                      color: Color.fromARGB(255, 233, 211, 17),
+                      size: 15,
+                    ),
+                    Icon(
+                      Icons.star,
+                      color: Color.fromARGB(255, 233, 211, 17),
+                      size: 15,
+                    ),
