@@ -28,3 +28,13 @@ class Langouge extends StatelessWidget {
             children: [
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  Text(
+                    'settings'.tr,
+                    style: AppStyle.text1,
+                  ),
+                  Obx(
+                    () => Switch(
+                      value: localeController.language.value == 'ar',
+                      onChanged: (bool value) {
+                        localeController.changeLanguage(value ? 'ar' : 'en');
