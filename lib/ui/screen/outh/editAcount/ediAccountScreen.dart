@@ -20,3 +20,14 @@ class EditAccount extends StatelessWidget {
           ),
         ),
         body: Container(
+          color: AppColor.primaryColorTow,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(vertical: 15, horizontal: 15),
+            child: Column(
+              children: [
+                const CircleAvatar(
+                  radius: 90,
+                  backgroundImage: AssetImage(ImageAseet.logoEditAccount),
+                ),
+                const SizedBox(
+                  height: 20,
