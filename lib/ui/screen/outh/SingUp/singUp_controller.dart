@@ -28,3 +28,16 @@ class SingUpControllerInp extends SingUpController {
     phone = TextEditingController();
     age = TextEditingController();
     passWord = TextEditingController();
+    super.onInit();
+  }
+
+  @override
+  void dispose() {
+    lastName.dispose();
+    firsName.dispose();
+    phone.dispose();
+    age.dispose();
+    passWord.dispose();
+    super.dispose();
+  }
+}
