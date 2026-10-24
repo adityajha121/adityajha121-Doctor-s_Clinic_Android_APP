@@ -18,3 +18,13 @@ class Langouge extends StatelessWidget {
           'langouge'.tr,
           style: AppStyle.bodylineTow,
         ),
+      ),
+      body: Container(
+        color: AppColor.primaryColorTow,
+        child: Padding(
+          padding: const EdgeInsets.all(16.0),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
