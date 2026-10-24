@@ -31,3 +31,14 @@ class AboutUs extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
+                  SizedBox(height: 10.h),
+                  Text(
+                    "you should remain in bed until the fever breaks in\n"
+                    "You should also wait until 24 hours after the fever\n"
+                    "has broken before you return to work. You do not\n"
+                    "want to risk getting your coworkers sick as well.",
+                    style: AppStyle.bodylineone.copyWith(fontSize: 14.sp),
+                  ),
+                  SizedBox(height: 30.h),
+                  const SctionTitel(text: "Team Work"),
+                  SizedBox(height: 12.h),
