@@ -31,3 +31,15 @@ class MakeAppointmentcontrollerImp extends AppointmentController {
 
   void selectTime(String time) {
     selectedTime.value = time;
+  }
+
+  @override
+  gotoHomepage() {
+    Get.toNamed(AppRoutes.homePage);
+  }
+
+  @override
+  gotopageMakeappointment() {
+    Get.toNamed(AppRoutes.makeAppointment);
+  }
+}
