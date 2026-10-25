@@ -25,3 +25,14 @@ class HomeScreenControllerImp extends HomeScreenController {
     {"titel": 'titel3'.tr, "icon": Icons.person_2_outlined},
     {"titel": 'titel4'.tr, "icon": Icons.settings_outlined},
   ];
+  @override
+  changePage(int i) {
+    currentPage = i;
+    update();
+  }
+
+  @override
+  gotopageDoctors() {
+    Get.toNamed(AppRoutes.pagesDoctorOne);
+  }
+}
