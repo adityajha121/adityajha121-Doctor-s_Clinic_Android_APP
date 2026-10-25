@@ -31,3 +31,14 @@ class Profile extends StatelessWidget {
                   children: [
                     Card(
                       margin: EdgeInsets.symmetric(vertical: 10.h),
+                      child: Container(
+                        color: Colors.white,
+                        child: ListTile(
+                          contentPadding: EdgeInsets.symmetric(
+                              horizontal: 16.w, vertical: 8.h),
+                          leading: CircleAvatar(
+                            radius: 35.r,
+                            backgroundImage: AssetImage(
+                              doctorProfilelist[index].images!,
+                            ),
+                            backgroundColor: AppColor.onBoardingtow,
