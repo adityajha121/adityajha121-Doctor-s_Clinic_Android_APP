@@ -31,3 +31,14 @@ class EditAccount extends StatelessWidget {
                 ),
                 const SizedBox(
                   height: 20,
+                ),
+                TextFormField(
+                  controller: phonController,
+                  keyboardType: TextInputType.phone,
+                  decoration: InputDecoration(
+                      labelText: 'labelText'.tr,
+                      hintStyle: AppStyle.textone,
+                      border: const OutlineInputBorder(),
+                      prefixIcon: const Icon(
+                        Icons.phone,
+                        color: AppColor.colortext,
