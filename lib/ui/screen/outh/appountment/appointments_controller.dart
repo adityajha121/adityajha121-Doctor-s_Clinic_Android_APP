@@ -8,3 +8,14 @@ class SearhController extends GetxController {
 
   @override
   void onInit() {
+    super.onInit();
+    filteredAppointments.value = allappointmentList;
+  }
+
+  void search(String query) {
+    searchQuery.value = query;
+    filteredAppointments.value = allappointmentList.where((appt) {
+      return appt.doctorname!.toLowerCase().contains(query.toLowerCase());
+    }).toList();
+  }
+}
