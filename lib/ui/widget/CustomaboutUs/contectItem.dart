@@ -16,3 +16,14 @@ class ContectItem extends StatelessWidget {
           color: const Color.fromARGB(255, 82, 80, 80),
         ),
         const SizedBox(
+          width: 10,
+        ),
+        Expanded(
+            child: Text(
+          text,
+          style: AppStyle.textappbar,
+        ))
+      ]),
+    );
+  }
+}
