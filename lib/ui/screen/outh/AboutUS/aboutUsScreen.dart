@@ -42,3 +42,14 @@ class AboutUs extends StatelessWidget {
                   SizedBox(height: 30.h),
                   const SctionTitel(text: "Team Work"),
                   SizedBox(height: 12.h),
+                  const TeamMember(
+                    name: "Dr.Jorg Khan",
+                    role:
+                        "you should remain in bed unt the fever breaks in You should until 24 hours after the fever",
+                    backgroundImage: AssetImage("images/doctor4.png"),
+                  ),
+                  SizedBox(height: 10.h),
+                  const TeamMember(
+                    name: "Dr.Safa shakia",
+                    role:
+                        "you should remain in bed unt the fever breaks in You should until 24 hours after the fever",
