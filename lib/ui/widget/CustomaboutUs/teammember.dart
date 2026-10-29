@@ -18,3 +18,13 @@ class TeamMember extends StatelessWidget {
   Widget build(BuildContext context) {
     return Card(
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+      elevation: 3,
+      child: Container(
+        color: Colors.white,
+        child: ListTile(
+          leading: CircleAvatar(
+              radius: 35,
+              backgroundColor: AppColor.primaryColorOne,
+              backgroundImage: backgroundImage),
+          title: Text(
+            name,
