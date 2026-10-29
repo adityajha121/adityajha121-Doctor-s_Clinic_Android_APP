@@ -20,3 +20,15 @@ class LogInControllerImp extends LogInController {
 
   @override
   void onInit() {
+    phone = TextEditingController();
+    passWord = TextEditingController();
+    super.onInit();
+  }
+
+  @override
+  void dispose() {
+    phone.dispose();
+    passWord.dispose();
+    super.dispose();
+  }
+}
