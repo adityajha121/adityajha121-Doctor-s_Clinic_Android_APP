@@ -178,3 +178,15 @@ class CustomPageDoctor extends StatelessWidget {
                     ),
                     Icon(
                       Icons.star,
+                      color: Color.fromARGB(255, 233, 211, 17),
+                      size: 15,
+                    ),
+                    Icon(
+                      Icons.star,
+                      color: Color.fromARGB(255, 233, 211, 17),
+                      size: 15,
+                    ),
+                  ],
+                ),
+                const SizedBox(
+                  height: 15,
