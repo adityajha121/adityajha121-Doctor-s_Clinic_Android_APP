@@ -86,3 +86,14 @@ class MakeAppointment extends StatelessWidget {
                       padding: EdgeInsets.symmetric(
                         horizontal: 16.w,
                         vertical: 10.h,
+                      ),
+                      decoration: BoxDecoration(
+                        color: isSelected
+                            ? AppColor.primaryColorOne
+                            : Colors.white,
+                        borderRadius: BorderRadius.circular(8.r),
+                        border: Border.all(color: Colors.grey.shade400),
+                      ),
+                      child: Text(
+                        time,
+                        style: TextStyle(
