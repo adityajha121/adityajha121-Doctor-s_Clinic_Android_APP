@@ -178,3 +178,21 @@ class HomePage extends StatelessWidget {
                             textThree: 'experience'.tr,
                             textFour: '6_years'.tr,
                             textFive: 'patients'.tr,
+                            textSix: '1_08k'.tr,
+                            backgroundImage:
+                                const AssetImage(ImageAseet.doctorFive),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  SizedBox(height: 30.h),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
