@@ -34,3 +34,15 @@ class Setting extends StatelessWidget {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
+                  ListTile(
+                    onTap: () {
+                      controller.goTopPageAboutUs();
+                    },
+                    title: Text('about'.tr,
+                        style: AppStyle.textThree.copyWith(fontSize: 16.sp)),
+                    trailing: Icon(
+                      Icons.help_outline_rounded,
+                      color: AppColor.primaryColorOne,
+                      size: 24.sp,
+                    ),
+                  ),
