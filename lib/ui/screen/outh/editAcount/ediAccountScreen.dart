@@ -42,3 +42,14 @@ class EditAccount extends StatelessWidget {
                       prefixIcon: const Icon(
                         Icons.phone,
                         color: AppColor.colortext,
+                      )),
+                ),
+                const SizedBox(
+                  height: 20,
+                ),
+                TextFormField(
+                  controller: passWordController,
+                  obscureText: true,
+                  decoration: InputDecoration(
+                      labelText: 'labelTex'.tr,
+                      hintStyle: AppStyle.textone,
