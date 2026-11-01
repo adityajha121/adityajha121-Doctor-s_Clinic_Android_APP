@@ -58,3 +58,15 @@ class SingUp extends StatelessWidget {
                       Text(
                         'textSingUp'.tr,
                         style: AppStyle.headline1,
+                      ),
+                      SizedBox(height: 10.h),
+                      Row(
+                        children: [
+                          Text(
+                            'body1'.tr,
+                            style: AppStyle.textone,
+                          ),
+                          InkWell(
+                            child: Text(
+                              'body2'.tr,
+                              style: AppStyle.textow,
