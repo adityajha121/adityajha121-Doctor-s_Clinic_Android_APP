@@ -70,3 +70,15 @@ class SingUp extends StatelessWidget {
                             child: Text(
                               'body2'.tr,
                               style: AppStyle.textow,
+                            ),
+                            onTap: () {
+                              controller.goTopageLogin();
+                            },
+                          )
+                        ],
+                      ),
+                      SizedBox(height: 32.h),
+                      CustomTextFormField(
+                        label: 'lable1'.tr,
+                        hintext: 'hinText1'.tr,
+                        mycontrollrt: controller.firsName,
