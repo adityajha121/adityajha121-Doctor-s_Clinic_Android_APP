@@ -64,3 +64,14 @@ class EditAccount extends StatelessWidget {
                 ),
                 ElevatedButton.icon(
                     onPressed: () {
+                      final phone = phonController.text;
+                      final passWord = phonController.text;
+                      print("Phone $phone \n PassWord $passWord");
+                    },
+                    icon: const Icon(
+                      Icons.save,
+                      color: Colors.white,
+                    ),
+                    label: Text(
+                      'buttonSave'.tr,
+                      style: AppStyle.textButtonStyle,
