@@ -18,3 +18,13 @@ class CustomButtomAppBarHome extends StatelessWidget {
           scrollDirection: Axis.horizontal,
           child: Row(
             children: [
+              ...List.generate(controller.listPage.length + 1, (index) {
+                int i = index > 2 ? index - 1 : index;
+                return index == 2
+                    ? const SizedBox(
+                        width:
+                            20) // بدلاً من Spacer (لأن Spacer لا يعمل داخل Scroll)
+                    : CustomButtomAPPBar(
+                        onPressed: () {
+                          controller.changePage(i);
+                        },
