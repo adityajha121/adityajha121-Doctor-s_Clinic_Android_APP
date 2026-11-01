@@ -46,3 +46,15 @@ class Setting extends StatelessWidget {
                       size: 24.sp,
                     ),
                   ),
+                  Divider(height: 1.h),
+                  ListTile(
+                    onTap: () {
+                      controller.goToPageEditAccount();
+                    },
+                    title: Text('edit'.tr,
+                        style: AppStyle.textThree.copyWith(fontSize: 16.sp)),
+                    trailing: Icon(
+                      Icons.read_more_sharp,
+                      color: AppColor.primaryColorOne,
+                      size: 24.sp,
+                    ),
