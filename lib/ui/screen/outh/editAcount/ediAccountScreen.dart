@@ -53,3 +53,14 @@ class EditAccount extends StatelessWidget {
                   decoration: InputDecoration(
                       labelText: 'labelTex'.tr,
                       hintStyle: AppStyle.textone,
+                      border: const OutlineInputBorder(),
+                      prefixIcon: const Icon(
+                        Icons.lock,
+                        color: AppColor.colortext,
+                      )),
+                ),
+                const SizedBox(
+                  height: 30,
+                ),
+                ElevatedButton.icon(
+                    onPressed: () {
