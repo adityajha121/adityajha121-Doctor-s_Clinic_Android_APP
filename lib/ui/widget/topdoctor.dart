@@ -53,3 +53,14 @@ class TopDocdor extends StatelessWidget {
                     ),
                     const SizedBox(
                       height: 10,
+                    ),
+                    Row(
+                      children: [
+                        const Icon(
+                          Icons.star,
+                          color: Color.fromARGB(255, 233, 211, 17),
+                          size: 15,
+                        ),
+                        Icon(icon,
+                            size: 13,
+                            color: const Color.fromARGB(255, 233, 211, 17)),
