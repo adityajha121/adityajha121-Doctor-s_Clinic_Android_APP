@@ -58,3 +58,15 @@ class Setting extends StatelessWidget {
                       color: AppColor.primaryColorOne,
                       size: 24.sp,
                     ),
+                  ),
+                  Divider(height: 1.h),
+                  ListTile(
+                    onTap: () {
+                      controller.goTopPagelangouge();
+                    },
+                    title: Text('Language'.tr,
+                        style: AppStyle.textThree.copyWith(fontSize: 16.sp)),
+                    trailing: Icon(
+                      Icons.language,
+                      color: AppColor.primaryColorOne,
+                      size: 24.sp,
