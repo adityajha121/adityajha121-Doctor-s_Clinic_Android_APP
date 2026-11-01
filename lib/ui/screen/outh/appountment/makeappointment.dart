@@ -97,3 +97,14 @@ class MakeAppointment extends StatelessWidget {
                       child: Text(
                         time,
                         style: TextStyle(
+                          color: isSelected ? Colors.white : Colors.black,
+                          fontSize: 16.sp,
+                        ),
+                      ),
+                    ),
+                  );
+                }).toList(),
+              );
+            }),
+            SizedBox(height: 32.h),
+            Center(
