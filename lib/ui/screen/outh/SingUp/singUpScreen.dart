@@ -82,3 +82,15 @@ class SingUp extends StatelessWidget {
                         label: 'lable1'.tr,
                         hintext: 'hinText1'.tr,
                         mycontrollrt: controller.firsName,
+                      ),
+                      CustomTextFormField(
+                        label: 'lable2'.tr,
+                        hintext: 'hinText2'.tr,
+                        mycontrollrt: controller.lastName,
+                      ),
+                      CustomTextFormField(
+                        label: 'lable3'.tr,
+                        hintext: 'hinText3'.tr,
+                        mycontrollrt: controller.phone,
+                      ),
+                      CustomTextFormField(
