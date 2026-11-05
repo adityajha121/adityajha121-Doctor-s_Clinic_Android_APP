@@ -42,3 +42,14 @@ class Profile extends StatelessWidget {
                               doctorProfilelist[index].images!,
                             ),
                             backgroundColor: AppColor.onBoardingtow,
+                          ),
+                          title: Text(
+                            doctorProfilelist[index].name!.tr,
+                            style: TextStyle(fontSize: 16.sp),
+                          ),
+                          subtitle: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              SizedBox(height: 4.h),
+                              Text(
+                                doctorProfilelist[index].specialty!.tr,
