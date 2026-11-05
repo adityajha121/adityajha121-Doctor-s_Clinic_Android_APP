@@ -14,3 +14,13 @@ List<Appointment> allappointmentList = [
       doctorname: 'doctornameTow'.tr,
       diagnosis: 'diagnosisTow'.tr,
       data: 'dataTow'.tr,
+      time: 'timeTow'.tr,
+      status: 'statusTow'.tr),
+  Appointment(
+      id: 'IdThree'.tr,
+      doctorname: 'doctornameThree'.tr,
+      diagnosis: 'diagnosisThree'.tr,
+      data: 'dataThree'.tr,
+      time: 'timeThree'.tr,
+      status: 'statusThree'.tr),
+];
