@@ -75,3 +75,14 @@ class TopDocdor extends StatelessWidget {
                             color: const Color.fromARGB(255, 233, 211, 17)),
                         Icon(icon,
                             size: 15,
+                            color: const Color.fromARGB(255, 233, 211, 17)),
+                      ],
+                    ),
+                    const SizedBox(
+                      height: 15,
+                    ),
+                    Text(
+                      textThree,
+                      style: AppStyle.bodylineTow,
+                    ),
+                    Text(
