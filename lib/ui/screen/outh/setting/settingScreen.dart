@@ -70,3 +70,15 @@ class Setting extends StatelessWidget {
                       Icons.language,
                       color: AppColor.primaryColorOne,
                       size: 24.sp,
+                    ),
+                  ),
+                  Divider(height: 1.h),
+                  ListTile(
+                    onTap: () {
+                      controller.logout();
+                    },
+                    title: Text('Logout'.tr,
+                        style: AppStyle.textThree.copyWith(fontSize: 16.sp)),
+                    trailing: Icon(
+                      Icons.exit_to_app,
+                      color: AppColor.primaryColorOne,
