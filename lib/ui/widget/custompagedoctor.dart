@@ -226,3 +226,15 @@ class CustomPageDoctor extends StatelessWidget {
                       style: AppStyle.bodylineTow,
                     ),
                   ],
+                ),
+                Row(
+                  children: [
+                    Text(
+                      textPatients,
+                      style: AppStyle.textThree,
+                    ),
+                    const SizedBox(
+                      width: 100,
+                    ),
+                    Text(
+                      textExperience,
