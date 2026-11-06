@@ -214,3 +214,15 @@ class CustomPageDoctor extends StatelessWidget {
                     SizedBox(
                       width: 80,
                     ),
+                    Text(
+                      "Experience",
+                      style: AppStyle.bodylineTow,
+                    ),
+                    SizedBox(
+                      width: 55,
+                    ),
+                    Text(
+                      "Reviews",
+                      style: AppStyle.bodylineTow,
+                    ),
+                  ],
