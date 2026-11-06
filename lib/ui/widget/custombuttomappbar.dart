@@ -28,3 +28,15 @@ class CustomButtomAPPBar extends StatelessWidget {
           ),
           Text(
             textButtom,
+            style: TextStyle(
+                fontSize: 13,
+                fontWeight: FontWeight.w400,
+                color: active == true
+                    ? AppColor.primaryColorOne
+                    : Colors.grey[600]),
+          )
+        ],
+      ),
+    );
+  }
+}
