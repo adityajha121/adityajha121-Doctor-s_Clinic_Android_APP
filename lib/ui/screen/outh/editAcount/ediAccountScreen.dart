@@ -75,3 +75,14 @@ class EditAccount extends StatelessWidget {
                     label: Text(
                       'buttonSave'.tr,
                       style: AppStyle.textButtonStyle,
+                    ),
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: const Color.fromARGB(255, 37, 179, 219),
+                      padding: const EdgeInsets.symmetric(horizontal: 30),
+                    ))
+              ],
+            ),
+          ),
+        ));
+  }
+}
