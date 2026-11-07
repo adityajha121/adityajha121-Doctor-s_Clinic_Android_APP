@@ -86,3 +86,14 @@ class TopDocdor extends StatelessWidget {
                       style: AppStyle.bodylineTow,
                     ),
                     Text(
+                      textFour,
+                      style: AppStyle.textThree,
+                    ),
+                    const SizedBox(
+                      height: 13,
+                    ),
+                    Text(
+                      textFive,
+                      style: AppStyle.bodylineTow,
+                    ),
+                    Text(
