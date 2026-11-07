@@ -106,3 +106,15 @@ class Appointmentspage extends StatelessWidget {
                                           .copyWith(fontSize: 14.sp),
                                     ),
                                     SizedBox(width: 32.w),
+                                    Text(
+                                      " Doctor\n ${appt.doctorname!}",
+                                      style: AppStyle.textThree
+                                          .copyWith(fontSize: 14.sp),
+                                    ),
+                                  ],
+                                ),
+                                SizedBox(height: 20.h),
+                                Row(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Text(
