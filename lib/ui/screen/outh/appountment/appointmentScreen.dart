@@ -118,3 +118,15 @@ class Appointmentspage extends StatelessWidget {
                                   crossAxisAlignment: CrossAxisAlignment.start,
                                   children: [
                                     Text(
+                                      "Id\n ${appt.id!}",
+                                      style: AppStyle.textThree
+                                          .copyWith(fontSize: 14.sp),
+                                    ),
+                                    SizedBox(width: 87.w),
+                                    Text(
+                                      " Diagnosis\n ${appt.diagnosis!}",
+                                      style: AppStyle.textThree
+                                          .copyWith(fontSize: 14.sp),
+                                    ),
+                                    SizedBox(width: 28.w),
+                                    Container(
