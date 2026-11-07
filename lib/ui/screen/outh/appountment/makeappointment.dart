@@ -108,3 +108,14 @@ class MakeAppointment extends StatelessWidget {
             }),
             SizedBox(height: 32.h),
             Center(
+              child: ElevatedButton(
+                onPressed: controller.selectedDate.value != null &&
+                        controller.selectedTime.value != null
+                    ? () {
+                        Get.snackbar(
+                          "Appointment Set",
+                          "Date: ${controller.selectedDate.value} at ${controller.selectedTime.value}",
+                          snackPosition: SnackPosition.BOTTOM,
+                        );
+                      }
+                    : null,
