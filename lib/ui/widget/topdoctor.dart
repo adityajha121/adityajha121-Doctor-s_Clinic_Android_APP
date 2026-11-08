@@ -97,3 +97,23 @@ class TopDocdor extends StatelessWidget {
                       style: AppStyle.bodylineTow,
                     ),
                     Text(
+                      textSix,
+                      style: AppStyle.textThree,
+                    )
+                  ],
+                ),
+              ),
+              Container(
+                margin: const EdgeInsets.only(top: 40),
+                child: CircleAvatar(
+                    radius: 70,
+                    backgroundColor: Colors.white,
+                    backgroundImage: backgroundImage),
+              )
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
