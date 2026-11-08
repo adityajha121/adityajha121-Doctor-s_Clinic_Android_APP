@@ -238,3 +238,15 @@ class CustomPageDoctor extends StatelessWidget {
                     ),
                     Text(
                       textExperience,
+                      style: AppStyle.textThree,
+                    ),
+                    const SizedBox(
+                      width: 80,
+                    ),
+                    Text(
+                      textReviews,
+                      style: AppStyle.textThree,
+                    ),
+                  ],
+                ),
+                const SizedBox(
