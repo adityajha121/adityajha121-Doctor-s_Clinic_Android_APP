@@ -119,3 +119,24 @@ class MakeAppointment extends StatelessWidget {
                         );
                       }
                     : null,
+                style: ElevatedButton.styleFrom(
+                  padding: EdgeInsets.zero,
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(8.r),
+                  ),
+                ),
+                child: CustomButtonLogSing(
+                  text: "Make Appoinment",
+                  backgroundcolor: AppColor.primaryColorOne,
+                  onPressed: () {
+                    controller.gotoHomepage();
+                  },
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
