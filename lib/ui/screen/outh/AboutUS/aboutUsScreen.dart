@@ -64,3 +64,14 @@ class AboutUs extends StatelessWidget {
                   ),
                   SizedBox(height: 18.h),
                   const SctionTitel(text: "About Us"),
+                  SizedBox(height: 15.h),
+                  const ContectItem(
+                    icon: Icons.email,
+                    text: "    contact@doctorsapp.com",
+                  ),
+                  const ContectItem(
+                    icon: Icons.phone,
+                    text: "    097593028",
+                  ),
+                  const ContectItem(
+                    icon: Icons.local_activity_outlined,
