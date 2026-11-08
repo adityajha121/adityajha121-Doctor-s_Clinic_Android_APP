@@ -94,3 +94,15 @@ class SingUp extends StatelessWidget {
                         mycontrollrt: controller.phone,
                       ),
                       CustomTextFormField(
+                        label: 'lable4'.tr,
+                        hintext: 'hinText4'.tr,
+                        mycontrollrt: controller.age,
+                      ),
+                      CustomTextFormField(
+                        label: 'lable5'.tr,
+                        hintext: 'hinText5'.tr,
+                        mycontrollrt: controller.passWord,
+                      ),
+                      SizedBox(height: 15.h),
+                      CustomButtonLogSing(
+                        text: 'bottonSingIn'.tr,
