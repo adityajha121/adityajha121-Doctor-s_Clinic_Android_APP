@@ -53,3 +53,14 @@ class Profile extends StatelessWidget {
                               SizedBox(height: 4.h),
                               Text(
                                 doctorProfilelist[index].specialty!.tr,
+                                style: TextStyle(fontSize: 14.sp),
+                              ),
+                              SizedBox(height: 2.h),
+                              Text(
+                                doctorProfilelist[index].hospital!.tr,
+                                style: TextStyle(fontSize: 13.sp),
+                              ),
+                            ],
+                          ),
+                        ),
+                      ),
