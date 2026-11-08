@@ -130,3 +130,15 @@ class Appointmentspage extends StatelessWidget {
                                     ),
                                     SizedBox(width: 28.w),
                                     Container(
+                                      height: 50.h,
+                                      width: 90.w,
+                                      decoration: BoxDecoration(
+                                        color: _getColorStuts(appt.status!),
+                                        borderRadius:
+                                            BorderRadius.circular(15.r),
+                                      ),
+                                      child: Center(
+                                        child: Text(
+                                          "${appt.status}",
+                                          style: AppStyle.textfour
+                                              .copyWith(fontSize: 12.sp),
