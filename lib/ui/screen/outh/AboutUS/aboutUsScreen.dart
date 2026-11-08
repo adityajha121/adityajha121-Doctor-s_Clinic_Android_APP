@@ -75,3 +75,14 @@ class AboutUs extends StatelessWidget {
                   ),
                   const ContectItem(
                     icon: Icons.local_activity_outlined,
+                    text: "    Damascous",
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
