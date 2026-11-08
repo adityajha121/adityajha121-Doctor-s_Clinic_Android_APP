@@ -31,3 +31,14 @@ class CustomBottobn extends GetView<OnboardingControllerImp> {
         child: MaterialButton(
           onPressed: () {
             controller.next();
+          },
+          child: Center(
+              child: Text(
+            style: AppStyle.textButtonStyle,
+            'onBourdingButton'.tr,
+          )),
+        ),
+      )
+    ]));
+  }
+}
