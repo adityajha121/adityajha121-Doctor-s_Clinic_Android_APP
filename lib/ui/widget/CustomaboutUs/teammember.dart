@@ -28,3 +28,14 @@ class TeamMember extends StatelessWidget {
               backgroundImage: backgroundImage),
           title: Text(
             name,
+            style: AppStyle.textow,
+          ),
+          subtitle: Text(
+            role,
+            style: AppStyle.bodylineone,
+          ),
+        ),
+      ),
+    );
+  }
+}
