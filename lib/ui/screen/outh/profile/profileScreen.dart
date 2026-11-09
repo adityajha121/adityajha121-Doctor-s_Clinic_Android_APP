@@ -64,3 +64,14 @@ class Profile extends StatelessWidget {
                           ),
                         ),
                       ),
+                    ),
+                  ],
+                )
+              ],
+            );
+          },
+        ),
+      ),
+    );
+  }
+}
