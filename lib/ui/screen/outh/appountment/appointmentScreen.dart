@@ -142,3 +142,15 @@ class Appointmentspage extends StatelessWidget {
                                           "${appt.status}",
                                           style: AppStyle.textfour
                                               .copyWith(fontSize: 12.sp),
+                                        ),
+                                      ),
+                                    )
+                                  ],
+                                ),
+                              ],
+                            ),
+                          ),
+                        ),
+                      );
+                    },
+                  ),
