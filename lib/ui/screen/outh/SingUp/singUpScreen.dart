@@ -106,3 +106,19 @@ class SingUp extends StatelessWidget {
                       SizedBox(height: 15.h),
                       CustomButtonLogSing(
                         text: 'bottonSingIn'.tr,
+                        backgroundcolor: AppColor.primaryColorOne,
+                        onPressed: () {
+                          controller.goTopageLogin();
+                        },
+                      )
+                    ],
+                  )
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
