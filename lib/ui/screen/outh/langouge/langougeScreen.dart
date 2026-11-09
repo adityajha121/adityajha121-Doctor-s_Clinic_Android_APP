@@ -38,3 +38,15 @@ class Langouge extends StatelessWidget {
                       value: localeController.language.value == 'ar',
                       onChanged: (bool value) {
                         localeController.changeLanguage(value ? 'ar' : 'en');
+                      },
+                    ),
+                  ),
+                ],
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
