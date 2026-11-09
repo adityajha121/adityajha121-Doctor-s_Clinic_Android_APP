@@ -154,3 +154,25 @@ class Appointmentspage extends StatelessWidget {
                       );
                     },
                   ),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+Color _getColorStuts(String status) {
+  switch (status) {
+    case "popular":
+      return AppColor.colorbotton1;
+    case "unacceptab":
+      return const Color.fromARGB(255, 255, 144, 96);
+    case "On hold":
+      return AppColor.colorbotton2;
+    default:
+      return Colors.grey;
+  }
+}
