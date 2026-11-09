@@ -82,3 +82,15 @@ class Setting extends StatelessWidget {
                     trailing: Icon(
                       Icons.exit_to_app,
                       color: AppColor.primaryColorOne,
+                      size: 24.sp,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
