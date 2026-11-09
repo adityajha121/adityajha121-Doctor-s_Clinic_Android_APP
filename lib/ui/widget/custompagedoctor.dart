@@ -250,3 +250,19 @@ class CustomPageDoctor extends StatelessWidget {
                   ],
                 ),
                 const SizedBox(
+                  height: 40,
+                ),
+                CustomButtonLogSing(
+                    text: "Make Appoinment ",
+                    backgroundcolor: AppColor.primaryColorOne,
+                    onPressed: () {
+                      controller.gotopageMakeappointment();
+                    }),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
