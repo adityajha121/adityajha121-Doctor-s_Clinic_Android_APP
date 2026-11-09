@@ -25,3 +25,14 @@ class Category extends StatelessWidget {
               children: [
                 CircleAvatar(radius: 30, backgroundImage: backgroundImage),
                 const SizedBox(
+                  height: 7,
+                ),
+                Text(text),
+              ],
+            ),
+          ),
+        )
+      ]),
+    );
+  }
+}
