@@ -18,3 +18,14 @@ List<DoctorProfileModel> doctorProfilelist = [
       specialty: 'specialtyThree'.tr,
       hospital: 'hospitalThree'.tr,
       images: ImageAseet.doctorOne),
+  DoctorProfileModel(
+      name: 'nameFour'.tr,
+      specialty: 'specialtyFour'.tr,
+      hospital: 'hospitalFore'.tr,
+      images: ImageAseet.doctorFive),
+  DoctorProfileModel(
+      name: 'nameOne'.tr,
+      specialty: 'specialtyOne'.tr,
+      hospital: 'hospitalOne'.tr,
+      images: ImageAseet.doctorFour),
+];
